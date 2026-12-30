@@ -1,0 +1,60 @@
+{
+  "aturan": {
+    "express_multiplier": 1.5,
+    "express_durasi_jam": 24,
+    "minimum_kg": 3,
+    "denda_penyimpanan_per_hari": 2000,
+    "batas_gratis_penyimpanan_hari": 7
+  },
+  "layanan": [
+    {
+      "kode": "CK",
+      "nama": "Cuci Kering Lipat",
+      "satuan": "kg",
+      "harga": 7000,
+      "durasi_jam": 48
+    },
+    {
+      "kode": "CS",
+      "nama": "Cuci Setrika",
+      "satuan": "kg",
+      "harga": 9000,
+      "durasi_jam": 72
+    },
+    {
+      "kode": "ST",
+      "nama": "Setrika Saja",
+      "satuan": "kg",
+      "harga": 6000,
+      "durasi_jam": 48
+    },
+    {
+      "kode": "BC",
+      "nama": "Bed Cover",
+      "satuan": "pcs",
+      "harga": 30000,
+      "durasi_jam": 72
+    },
+    {
+      "kode": "SP",
+      "nama": "Sepatu",
+      "satuan": "pasang",
+      "harga": 35000,
+      "durasi_jam": 96
+    },
+    {
+      "kode": "JS",
+      "nama": "Jas atau Blazer",
+      "satuan": "pcs",
+      "harga": 25000,
+      "durasi_jam": 72
+    },
+    {
+      "kode": "BN",
+      "nama": "Boneka Besar",
+      "satuan": "pcs",
+      "harga": 40000,
+      "durasi_jam": 96
+    }
+  ]
+}
